@@ -370,14 +370,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="108180.4176" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="18" BORDERTOP="36" BORDERBOTTOM="18" NUM="260" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="109012.4208" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="18" BORDERTOP="36" BORDERBOTTOM="18" NUM="261" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="109012.4208" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="18" BORDERTOP="36" BORDERBOTTOM="18" NUM="262" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="118.0008" YPOS="776.0016" OwnPage="2" ItemID="1922368101" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="118.0008" gYpos="1483361451744.17" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="118.0008" YPOS="776.0016" OwnPage="2" ItemID="1922368101" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="118.0008" gYpos="1490993754891.63" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1922489685" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="17762327074.0008" gYpos="1483360522400.17" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1922489685" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="17847389566.0008" gYpos="1490992825547.63" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -6047,7 +6047,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="70776.2736" OwnPage="169" ItemID="2027079221" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="65784.2735999994" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XIV Mare Quasi Coāgulātum (Orīginālis)"/>
+                <ITEXT CH="Caput XIV Mare Quasi Coagulātum (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -6059,14 +6059,14 @@
                 <ITEXT CH="Caput XIV "/>
                 <para PARENT="Chapter Heading"/>
                 <para PARENT="Chapter Heading"/>
-                <ITEXT CH="Mare Quasi Coāgulātum"/>
+                <ITEXT CH="Mare Quasi Coagulātum"/>
                 <para PARENT="Chapter Heading"/>
                 <para/>
                 <ITEXT CH="[1] Porrō post trēs diēs et noctēs, cessāvit ventus, et coepit mare esse quasi coāgulātum"/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
                 <ITEXT CH=", prae nimiā tranquillitāte. [2] Sānctus pater dīxit: “Mittite rēmigēs"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
-                <ITEXT CH=" in nāvim, et laxātē vēla, iuxtā: ubicumque vult Deus enim gubernāre illam"/>
+                <ITEXT CH=" in nāvim, et laxāte vēla, iuxtā: ubicumque vult Deus enim gubernāre illam"/>
                 <ITEXT FEATURES="inherit superscript" CH="3"/>
                 <ITEXT CH=", faciet.” [3] Ferēbātur itaque nāvis circiter, per vīgintī diēs. Post haec, iterum ventum Deus illīs suscitāvit prosperum, ab occidente contrā orientem. [4] Coepērunt simul tendere vēla in altum et nāvigāre. Reficiēbant semper post triduānum."/>
                 <para PARENT="Latin"/>
@@ -6078,119 +6078,123 @@
         <PAGEOBJECT XPOS="766.0008" YPOS="70776.2736" OwnPage="170" ItemID="2027236949" PTYPE="4" WIDTH="540" HEIGHT="718.726114649697" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 718.726 L0 718.726 L0 0 Z" copath="M0 0 L540 0 L540 718.726 L0 718.726 L0 0 Z" gXpos="766.0008" gYpos="70776.2736" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="ab: from, out of, by, since"/>
+                <ITEXT CH="ab: from, out of, by"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="altum: high; singular neuter accusative from altus, alta, altum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="cessāvit: it ceased; 3rd person singular perfect from cessō, cessāre, cessāvī, cessātus"/>
+                <ITEXT CH="caput: chapter; singular neuter nominative from caput, capitis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="circiter: near, close, about"/>
+                <ITEXT CH="cessāvit: it ceased; 3rd person singular perfect from cessō, cessāre, cessāvī, cessātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="coagulātum: having been coagulated; singular neuter nominative perfect passive participle from coagulat.um"/>
+                <ITEXT CH="circiter: in a circle"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="coepērunt: they started; from coepī, coepisse, coepī, coeptum"/>
+                <ITEXT CH="coagulātum: having been coagulated; singular neuter nominative participle from coagulō, coagulāre, coagulāvī, coagulātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="coepit: he started; 3rd person singular present from coepio, coepere, coepi, coeptus"/>
+                <ITEXT CH="coepērunt: they started; 3rd person plural perfect from coepī, coepisse, coepī, coeptum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="contrā: against, away from, facing"/>
+                <ITEXT CH="coepit: it started; 3rd person singular perfect from coepī, coepisse, coepī, coeptum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Deus: God; singular masculine nominative from Deus, Dei"/>
+                <ITEXT CH="contrā: against"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="diēs: day; singular common nominative from diēs, diēī"/>
+                <ITEXT CH="deus: god; singular masculine nominative from deus, deī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="dīxit: he said; 3rd person singular perfect from dīcō, dīcere, dīxī, dictus"/>
+                <ITEXT CH="diēs: days; plural masculine-or-feminine accusative from diēs, diēī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="enim: for, truly, really, indeed"/>
+                <ITEXT CH="dīxit: he said; 3rd person singular perfect from dīcō, dīcere, dīxī, dictum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="esse: to be"/>
+                <ITEXT CH="enim: for, because"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="esse: to be; present active infinitive from sum, esse, fuī, futūrum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="et: and"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="faciet: it will make; 3rd person singular future from faciō, facere, fēcī, factus"/>
+                <ITEXT CH="faciet: He will do; 3rd person singular future from faciō, facere, fēcī, factum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ferēbātur: it was brought; 3rd person singular imperfect passive from ferō, ferre, tulī, lātus"/>
+                <ITEXT CH="ferēbātur: it was being brought; 3rd person singular imperfect passive from ferō, ferre, tulī, lātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="gubernāre: to steer, to direct, to guide;"/>
+                <ITEXT CH="gubernāre: to steer, guide; present active infinitive from gubernō, gubernāre, gubernāvī, gubernātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="haec: this, these; singular feminine nominative or plural neuter nom. or acc. of hic, haec, hoc"/>
+                <ITEXT CH="haec: these; plural neuter accusative from hic, haec, hoc"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="illam: that; singular feminine accusative from ille, illa, illud"/>
+                <ITEXT CH="illam: it; singular feminine accusative from ille, illa, illud"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="illīs: those; plural dative or ablative from ille, illa, illud"/>
+                <ITEXT CH="illīs: them; plural masculine dative from ille, illa, illud"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="in: into (with accusative), in (with ablative)"/>
+                <ITEXT CH="in: in, on"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="itaque: so then, therefore"/>
+                <ITEXT CH="itaque: therefore"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="iterum: again"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="iuxtā: near, nearly"/>
+                <ITEXT CH="iuxtā: according to"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="laxāte: loosen! relax!; plural imperative from laxō, laxāre, laxāvī, laxātus"/>
+                <ITEXT CH="laxāte: relax!; plural active imperative from laxō, laxāre, laxāvī, laxātum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="mare: sea; singular neuter nominative from mare, maris"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="mittite: put!; 2nd person plural present imperative from mittō, mittere, mīsī, missus"/>
+                <ITEXT CH="Mittite: leave!; plural active imperative from mittō, mittere, mīsī, missum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nāvigāre: to sail;"/>
+                <ITEXT CH="nāvigāre: to sail; present active infinitive from nāvigō, nāvigāre, nāvigāvī, nāvigātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nāvim: boat; singular feminine accusative from nāvis, nāvis"/>
+                <ITEXT CH="nāvim: ship; singular feminine accusative from nāvis, nāvis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nāvis: boat; singular feminine nominative from nāvis, nāvis"/>
+                <ITEXT CH="nāvis: ship; singular feminine nominative from nāvis, nāvis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nimia: too much"/>
+                <ITEXT CH="nimiā: excessive; singular feminine ablative from nimius, nimia, nimium"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="noctēs: nights; plural feminine accusative from nox, noctis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="occidente: east; singular masculine ablative from occidēns, occidentis"/>
+                <ITEXT CH="occidente: west; singular masculine ablative from occidēns, occidentis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="orientem: daybreak, dawn, East; singular common accusative present participle from orior, oriri, ortus sum"/>
+                <ITEXT CH="orientem: east; singular masculine accusative from oriēns, orientis"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="pater: father; singular masculine nominative from pater, patris"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="per: through"/>
+                <ITEXT CH="per: through, during, by means of"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="porrō: farther, further, also"/>
+                <ITEXT CH="porrō: further"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="post: behind, after, since"/>
+                <ITEXT CH="post: after"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="prae: before, in front, because of"/>
+                <ITEXT CH="prae: because of"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="prosperum: favorable, prosperous; singular neuter nominative from prosperus, prospera -um, prosperior -or -us, prosperrimus -a -um"/>
+                <ITEXT CH="prosperum: favorable; singular masculine accusative from prosperus, prospera, prosperum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="quasi: as if, like, as much as"/>
+                <ITEXT CH="quasi: as if, like"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="reficiēbant: eating, restoring (themselves); 3rd person plural imperfect from reficiō, reficere, refēcī, refectus"/>
+                <ITEXT CH="reficiēbant: they were restoring; 3rd person plural imperfect from reficiō, reficere, refēcī, refectum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="rēmigēs: oars, oarmen; plural masculine nominative or accusative from rēmex, rēmigēs"/>
+                <ITEXT CH="rēmigēs: oars; plural masculine accusative from rēmex, rēmigis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="sānctus: holy, saint"/>
+                <ITEXT CH="sānctus: holy; singular masculine nominative from sānctus, sāncta, sānctum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="semper: always"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="simul: at the same time as"/>
+                <ITEXT CH="simul: together"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="suscitāvīt: he stirred up, he awakened; 3rd person singular perfect from suscitō, suscitāre, suscitāvī, suscitātus"/>
+                <ITEXT CH="suscitāvit: He stirred up; 3rd person singular perfect from suscitō, suscitāre, suscitāvī, suscitātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="tendere: to stretch, to extend;"/>
+                <ITEXT CH="tendere: to extend; present active infinitive from tendō, tendere, tetendī, tentum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="tranquillitāte: tranquility; singular feminine ablative from tranquillitās, tranquillitātis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="trēs: three; plural common nominative from trēs -es -ia, tertius -a -um, terni -ae -a, ter"/>
+                <ITEXT CH="trēs: three; plural masculine accusative from trēs"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="triduānum: three days; plural feminine genitive from triduāna, triduānae"/>
+                <ITEXT CH="triduānum: three days; singular neuter accusative from triduānus, triduāna, triduānum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ubicumque: everywhere"/>
+                <ITEXT CH="ubicumque: wherever"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vēla: sail, cloth; plural neuter nominative from vēlum, vēlī"/>
+                <ITEXT CH="vēla: sails; plural neuter accusative from vēlum, vēlī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ventum: wind; singular neuter nominative perfect passive participle from vent.um"/>
+                <ITEXT CH="ventum: wind; singular masculine accusative from ventus, ventī"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="ventus: wind; singular masculine nominative from ventus, ventī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vīgintī: 20"/>
+                <ITEXT CH="vīgintī: 20; plural masculine accusative from vīgintī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vult: he wants; singular 3rd person present from volō, velle, voluī (irr.)"/>
+                <ITEXT CH="vult: he wants; 3rd person singular present from velle"/>
+                <para PARENT="Vocab"/>
+                <ITEXT CH="XIV: 19"/>
                 <trail PARENT="Vocab"/>
             </StoryText>
         </PAGEOBJECT>
@@ -6205,7 +6209,9 @@
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
                 <ITEXT FONT="DejaVu Serif Italic" FEATURES="inherit" CH="Put the oars into the boat and loosen the sail."/>
-                <ITEXT CH=" rēmigēs has a definition of &quot;oarsmen&quot; in the dictionary but &quot;oars&quot; seems to be what the author is trying to communicate. Presumably, loosening the sail means that the boat will drift through sea."/>
+                <ITEXT CH=" "/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="rēmigēs"/>
+                <ITEXT CH=" has a definition of &quot;oarsmen&quot; in the dictionary but &quot;oars&quot; seems to be what the author is trying to communicate. Presumably, loosening the sail means that the boat will drift through sea."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="3"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="For everywhere God wills to steer something, that he will do."/>
@@ -6463,7 +6469,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="71608.2768" OwnPage="171" ItemID="2029860645" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="66616.2767999995" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Orīginālis)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -6475,7 +6481,7 @@
                 <ITEXT CH="Caput XV "/>
                 <para PARENT="Chapter Heading"/>
                 <para PARENT="Chapter Heading"/>
-                <ITEXT CH="Fēsta in Diversīs Īnsulīs"/>
+                <ITEXT CH="Fēsta in Dīversīs Īnsulīs"/>
                 <para PARENT="Chapter Heading"/>
                 <para/>
                 <ITEXT CH="[1]     Quādam vērō diē"/>
@@ -6496,7 +6502,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="72440.28" OwnPage="173" ItemID="2034596469" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="67448.2799999995" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Orīginālis)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -6982,7 +6988,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="73272.2832" OwnPage="175" ItemID="2040742229" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="68280.2831999995" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Orīginālis)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -7184,7 +7190,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="74104.2864" OwnPage="177" ItemID="2044718149" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="69112.2863999995" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Orīginālis)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -7207,7 +7213,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="74936.2896" OwnPage="179" ItemID="2048544389" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="69944.2895999995" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Orīginālis)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -7606,7 +7612,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="75768.2928" OwnPage="181" ItemID="2056882613" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="70776.2927999995" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Orīginālis)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Orīginālis)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -26672,7 +26678,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="15032.0592" OwnPage="35" ItemID="260700822" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="46648.059199999" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Simplicissimus)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Simplicissimus)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -26684,7 +26690,7 @@
                 <ITEXT CH="Caput XV"/>
                 <para PARENT="Chapter Heading"/>
                 <para PARENT="Chapter Heading"/>
-                <ITEXT CH="Fēsta in Diversīs Īnsulīs"/>
+                <ITEXT CH="Fēsta in Dīversīs Īnsulīs"/>
                 <para PARENT="Chapter Heading"/>
                 <para/>
                 <tab/>
@@ -26892,7 +26898,7 @@
         <PAGEOBJECT XPOS="118.0008" YPOS="15864.0624" OwnPage="37" ItemID="265016806" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" gXpos="118.0008" gYpos="47480.0623999986" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs (Simplicissimus)"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs (Simplicissimus)"/>
                 <trail PARENT="Default Paragraph Style" ALIGN="1"/>
             </StoryText>
         </PAGEOBJECT>
@@ -32345,7 +32351,7 @@
                 <tab/>
                 <ITEXT CH="34"/>
                 <para PARENT="TOC"/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs"/>
                 <tab/>
                 <ITEXT CH="36"/>
                 <para PARENT="TOC"/>
@@ -32451,11 +32457,11 @@
                 <tab/>
                 <ITEXT CH="164"/>
                 <para PARENT="TOC"/>
-                <ITEXT CH="Caput XIV Mare Quasi Coāgulātum"/>
+                <ITEXT CH="Caput XIV Mare Quasi Coagulātum"/>
                 <tab/>
                 <ITEXT CH="170"/>
                 <para PARENT="TOC"/>
-                <ITEXT CH="Caput XV Fēsta in Diversīs Īnsulīs"/>
+                <ITEXT CH="Caput XV Fēsta in Dīversīs Īnsulīs"/>
                 <tab/>
                 <ITEXT CH="172"/>
                 <para PARENT="TOC"/>
