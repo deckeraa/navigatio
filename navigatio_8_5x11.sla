@@ -370,14 +370,14 @@
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="108180.4176" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="18" BORDERTOP="36" BORDERBOTTOM="18" NUM="260" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="100.0008" PAGEYPOS="109012.4208" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="18" BORDERTOP="36" BORDERBOTTOM="18" NUM="261" NAM="" MNAM="Latin left" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
         <PAGE PAGEXPOS="712.0008" PAGEYPOS="109012.4208" PAGEWIDTH="612" PAGEHEIGHT="792" BORDERLEFT="54" BORDERRIGHT="18" BORDERTOP="36" BORDERBOTTOM="18" NUM="262" NAM="" MNAM="Vocab right" Size="Letter" Orientation="0" LEFT="0" PRESET="0" VerticalGuides="" HorizontalGuides="" AGhorizontalAutoGap="0" AGverticalAutoGap="0" AGhorizontalAutoCount="0" AGverticalAutoCount="0" AGhorizontalAutoRefer="0" AGverticalAutoRefer="0" AGSelection="0 0 0 0" pageEffectDuration="1" pageViewDuration="1" effectType="0" Dm="0" M="0" Di="0"/>
-        <MASTEROBJECT XPOS="118.0008" YPOS="776.0016" OwnPage="2" ItemID="1922368101" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="118.0008" gYpos="1543887557948.4" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="118.0008" YPOS="776.0016" OwnPage="2" ItemID="1922368101" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Latin left" gXpos="118.0008" gYpos="1548527365234.09" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
                 <trail ALIGN="1"/>
             </StoryText>
         </MASTEROBJECT>
-        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1922489685" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="18436894282.0008" gYpos="1543886628604.4" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <MASTEROBJECT XPOS="154.0008" YPOS="776.0016" OwnPage="3" ItemID="1922489685" PTYPE="4" WIDTH="540" HEIGHT="18" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 18 L0 18 L0 0 Z" copath="M0 0 L540 0 L540 18 L0 18 L0 0 Z" OnMasterPage="Vocab right" gXpos="18488605222.0008" gYpos="1548526435890.09" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <var name="pgno" FONTSIZE="12"/>
@@ -9265,7 +9265,7 @@
             <StoryText>
                 <DefaultStyle/>
                 <para/>
-                <ITEXT CH="[9] Dum ūna turma perfīniēbat illum versiculum, alia turma stābat et incipiēbat cantāre carmen praedictum, et ita faciēbant sine cessātiōne. [10] Erat autem prīma turma puerōrum in vestibus candidissimīs, et secunda in ianthinīs vestibus, et tertia turma in purpureīs dalmaticīs."/>
+                <ITEXT CH="[9] Dum ūna turma perfīniēbat illum versiculum, alia turma stābat et incipiēbat cantāre carmen praedictum, et ita faciēbant sine cessātiōne. [10] Erat autem prīma turma puerōrum in vestibus candidissimīs, et secunda in ianthinīs vestibus, et tertia turma in purpūreīs dalmaticīs."/>
                 <para PARENT="Latin"/>
                 <ITEXT CH="[11]     Erat hōra quārta quandō tenuērunt portum īnsulae. Cum autem sexta vēnerat, coepērunt cantāre turmae simul, dīcentēs: [12] “Deus misereātur nostrī"/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
@@ -9277,11 +9277,11 @@
                 <ITEXT FEATURES="inherit superscript" CH="4"/>
                 <ITEXT CH=",” et “Ecce, quam bonum"/>
                 <ITEXT FEATURES="inherit superscript" CH="5"/>
-                <ITEXT CH=",” “Lauda Hierusalem"/>
+                <ITEXT CH=",” “Laudā Hierūsalēm"/>
                 <ITEXT FEATURES="inherit superscript" CH="6"/>
                 <ITEXT CH="”; [14] cantābant ad vesperās: “Tē decet hymnus, Deus, in Syon"/>
                 <ITEXT FEATURES="inherit superscript" CH="7"/>
-                <ITEXT CH=",” “Benedic, anima mea, Dominō"/>
+                <ITEXT CH=",” “Benedīc, anima mea, Dominō"/>
                 <ITEXT FEATURES="inherit superscript" CH="8"/>
                 <ITEXT CH=",” “Domine, Deus meus"/>
                 <ITEXT FEATURES="inherit superscript" CH="9"/>
@@ -9305,242 +9305,244 @@
         <PAGEOBJECT XPOS="766.0008" YPOS="80760.3120000001" OwnPage="194" ItemID="2086442389" PTYPE="4" WIDTH="540" HEIGHT="718.420382165652" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="2" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 718.42 L0 718.42 L0 0 Z" copath="M0 0 L540 0 L540 718.42 L0 718.42 L0 0 Z" gXpos="766.0008" gYpos="80760.3120000001" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
-                <ITEXT CH="ad: to, towards, at, according to"/>
+                <ITEXT CH="ad: for or to, towards"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="adiūtōrium: help, support; plural masculine genitive from adjutor, adjutoris"/>
+                <ITEXT CH="adiūtōrium: help; singular neuter accusative from adiūtōrium, adiūtōriī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="alia: other; singular feminine nominative from alius, alia, aliud"/>
+                <ITEXT CH="alia: other; singular feminine nominative from alius, alia, alium"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="aliōs: others; plural masculine accusative from alius, alia, aliud"/>
+                <ITEXT CH="aliōs: others; plural masculine accusative from alius, alia, alium"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="anima: soul, mind, life; singular feminine nominative from anima, animae"/>
+                <ITEXT CH="anima: soul; singular feminine nominative from anima, animae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="anteā: before"/>
+                <ITEXT CH="anteā: previously, before"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="attamen: nevertheless"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="audiēbant: they were hearing; 3rd person plural imperfect from audio, audire, audivi, auditus"/>
+                <ITEXT CH="audiēbant: they were hearing; 3rd person plural imperfect from audiō, audīre, audīvī, audītum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="autem: but, however, moreover"/>
+                <ITEXT CH="autem: however, therefore"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="benedīc: bless!; 2nd person singular present imperative from benedīcō, benedīcere, benedīxī, benedictus"/>
+                <ITEXT CH="benedīc: bless!; singular active imperative from benedīcō, benedīcere, benedīxī, benedictum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="bonum: good; singular neuter nominative from bonum, boni"/>
+                <ITEXT CH="bonum: good; singular neuter nominative from bonus, bona, bonum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="candidissimīs: most bright/white, very bright/white; plural ablative from candidus, candida -um, candidior -or -us, candidissimus -a -um"/>
+                <ITEXT CH="candidissimīs: very bright, white; plural neuter ablative from candidus, candida, candidum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="canentium: singing; plural genitive present participle from canō, canere, cecinī, cantus"/>
+                <ITEXT CH="canentium: of singing; plural neuter genitive participle from canō, canere, canī, cantātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="cantābant: they were singing; 3rd person plural imperfect from cantō, cantāre, cantāvī, cantātus"/>
+                <ITEXT CH="cantābant: they were singing; 3rd person plural imperfect from cantō, cantāre, cantāvī, cantātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="cantāre: to sing;"/>
+                <ITEXT CH="cantāre: to sing; present active infinitive from cantō, cantāre, cantāvī, cantātum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="cantum: song; singular masculine accusative from cantus, cantūs"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="carmen: song, poem, prayer; singular neuter nominative from carmen, carminis"/>
+                <ITEXT CH="carmen: song; singular neuter accusative from carmen, carminis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="cessātiōne: rest, relaxation, respite; singular feminine ablative from cessātiō, cessātiōnis"/>
+                <ITEXT CH="cessātiōne: rest; singular feminine ablative from cessātiō, cessātiōnis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="clāritātis: brightness, clarity; singular feminine genitive from clāritās, clāritātis"/>
+                <ITEXT CH="clāritātis: of brightness, clarity; singular feminine genitive from clāritās, clāritātis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="coepērunt: they started; from coepī, coepisse, coepī, coeptum"/>
+                <ITEXT CH="coepērunt: they started; 3rd person plural perfect from coepī, coepisse, coepī, coeptum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="crēdidī: I believed, I entrusted; 1st person singular perfect from credo, credere, credidi, creditus"/>
+                <ITEXT CH="crēdidī: I believed; 1st person singular perfect from crēdō, crēdere, crēdidī, crēditum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="cum: with"/>
+                <ITEXT CH="cum: when"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="dalmaticīs: deacon's vestmests; plural feminine ablative from dalmatica, dalmaticae"/>
+                <ITEXT CH="dalmaticīs: deacon's vestments; plural feminine ablative from dalmatica, dalmaticae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="dē: of, from, away from, down from"/>
+                <ITEXT CH="dē: from"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="decet: it is fitting; 3rd person singular present from decet, decēre, decuit, -"/>
+                <ITEXT CH="decet: it befits; 3rd person singular present from decet, decēre, decuī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Deus: God; singular masculine nominative from Deus, Dei"/>
+                <ITEXT CH="deus: god; singular masculine nominative from deus, deī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="dīcentēs: saying; plural common nominative present participle from dīcō, dīcere, dīxī, dictus"/>
+                <ITEXT CH="dīcentēs: saying; plural feminine nominative participle from dīcō, dīcere, dīxī, dictum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Domine: lord, master; singular masculine vocative from dominus, dominī"/>
+                <ITEXT CH="domine: Lord; singular masculine vocative from dominus, dominī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Dominō: lord; singular masculine dative from dominus, dominī"/>
+                <ITEXT CH="Dominō: Lord; singular masculine dative from Dominus, Dominī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Dominum: lord; singular masculine accusative from dominus, dominī"/>
+                <ITEXT CH="Dominum: Lord; singular masculine accusative from Dominus, Dominī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="dum: while, as long as, until"/>
+                <ITEXT CH="dum: while"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ecce: Look! Behold!"/>
+                <ITEXT CH="ecce: behold"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="erat: he was;"/>
+                <ITEXT CH="erat: it was; 3rd person singular imperfect from sum, esse, fuī, futūrum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="et: and"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="faciēbant: they were doing, they were making; 3rd person plural imperfect from faciō, facere, fēcī, factus"/>
+                <ITEXT CH="faciēbant: they were doing; 3rd person plural imperfect from faciō, facere, fēcī, factum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="fīnem: boundary, end, limit; singular common accusative from fīnis, fīnis"/>
+                <ITEXT CH="fīnem: end; singular masculine accusative from fīnis, fīnis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="gradus: step; singular masculine nominative from gradus, gradūs"/>
+                <ITEXT CH="gradūs: steps; plural masculine accusative from gradus, gradūs"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Hierusalem: Jerusalem"/>
+                <ITEXT CH="Hierūsalēm: Jerusalem; singular neuter accusative from Hierūsalēm"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="hōra: hour, time; singular feminine nominative from hōra, hōrae"/>
+                <ITEXT CH="hōra: hour; singular feminine nominative from hōra, hōrae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="hōram: hour, time; singular feminine accusative from hōra, hōrae"/>
+                <ITEXT CH="hōram: hour; singular feminine accusative from hōra, hōrae"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="hymnus: hymn; singular masculine nominative from hymnus, hymnī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ianthinīs: violet-colored; plural ablative from janthinus, janthina, janthinum"/>
+                <ITEXT CH="ianthinīs: violet-colored; plural neuter ablative from ianthinus, ianthina, ianthinum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="illam: that; singular feminine accusative from ille, illa, illud"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="illum: that; singular feminine accusative from ille, illa, illud"/>
+                <ITEXT CH="illum: that; singular masculine accusative from ille, illa, illud"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="in: into (with accusative), in (with ablative)"/>
+                <ITEXT CH="in: in, on"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="incipiēbat: he was starting; 3rd person singular imperfect from incipiō, incipere, incēpī, inceptus"/>
+                <ITEXT CH="incipiēbat: it was beginning; 3rd person singular imperfect from incipiō, incipere, incēpī, inceptum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="īnsulae: island; singular feminine genitive from īnsula, īnsulae"/>
+                <ITEXT CH="īnsulae: island's; singular feminine genitive from īnsula, īnsulae"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="īnsulam: island; singular feminine accusative from īnsula, īnsulae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="intende: hold out! stretch! exert!; 2nd person singular present imperative from intendō, intendere, intendī, intentus"/>
+                <ITEXT CH="intende: intend!; singular active imperative from intendō, intendere, intendī, intentum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="intermissiōne: intermission, interruption; singular feminine from intermissiō, intermissiōnis"/>
+                <ITEXT CH="intermissiōne: interruption; singular feminine ablative from intermissiō, intermissiōnis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ita: yes"/>
+                <ITEXT CH="ita: thus, in this manner"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="laudā: praise!; singular imperative from laudō, laudāre, laudāvī, laudātus"/>
+                <ITEXT CH="laudā: praise!; singular active imperative from laudō, laudāre, laudāvī, laudātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="laudāte: praise!; plural imperative from laudō, laudāre, laudāvī, laudātus"/>
+                <ITEXT CH="laudāte: praise!; plural active imperative from laudō, laudāre, laudāvī, laudātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="mātūtīnās: mornings; plural feminine accusative from matutinus, matutina, matutinum"/>
+                <ITEXT CH="mātūtīnās: morning; plural feminine accusative from mātūtīnus, mātūtīna, mātūtīnum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="mea: my; singular feminine nominative from meus, mea, meum"/>
+                <ITEXT CH="mea: my; singular feminine nominative from meus"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="meum: my; singular neuter nominative from meus, mea, meum"/>
+                <ITEXT CH="meum: my; singular neuter accusative from meus"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="meus: my; singular masculine nominative from meus, mea, meum"/>
+                <ITEXT CH="meus: my; singular masculine nominative from meus"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="mīrae: wonderful, marvelous; singular feminine genitive from mīrus, mīra, mīrum"/>
+                <ITEXT CH="mīrae: marvelous; singular feminine genitive from mīrus, mīra, mīrum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="misereātur: he (might) pity; 3rd person singular present passive subjunctive from misereō, miserēre, miseruī, miseritus"/>
+                <ITEXT CH="misereātur: may he pity; 3rd person singular present subjunctive from misereor, miserērī, miseritum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="nōn: not"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nōnam: the 9th"/>
+                <ITEXT CH="nōnam: ninth; singular feminine accusative from nōnus, nōna, nōnum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nostrī: our; sing. masc. gen. or pl. masc. nom. or sing. neut. gen. of noster"/>
+                <ITEXT CH="nostrī: our; plural common genitive from ego"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nūbēs: cloud; 2nd person singular future from nubo, nubere, nupsi, nuptus"/>
+                <ITEXT CH="nūbēs: cloud; singular feminine nominative from nūbēs, nūbis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="nūbis: cloud; 2nd person singular present from nubo, nubere, nupsi, nuptus"/>
+                <ITEXT CH="nūbis: cloud's; singular feminine genitive from nūbēs, nūbis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="obumbrāvit: it overshadowed, it darkened; 3rd person singular perfect from obumbrō, obumbrāre, obumbrāvī, obumbrātus"/>
+                <ITEXT CH="obumbrāvit: it overshadowed; 3rd person singular perfect from obumbrō, obumbrāre, obumbrāvī, obumbrātum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ōrātiōnem: oration, speech, discourse; singular feminine accusative from ōrātiō, ōrātiōnis"/>
+                <ITEXT CH="ōrātiōnem: prayer; singular feminine accusative from ōrātiō, ōrātiōnis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="perfīniēbat: he was completing; 3rd person singular imperfect from perfīniō, perfīnīre, perfīnīvī, perfīnītus"/>
+                <ITEXT CH="perfīniēbat: it was completing; 3rd person singular imperfect from perfīniō, perfīnīre, perfīnīvī, perfīnītum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="perfīnīvissent: they (might) have had completed; 3rd person plural pluperfect subjunctive from perfīniō, perfīnīre, perfīnīvī, perfīnītus"/>
+                <ITEXT CH="perfīnīssent: they had completed; 3rd person plural pluperfect subjunctive from perfīniō, perfīnīre, perfīnīvī, perfīnītum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="portum: harbor, port; singular masculine accusative from portus, portūs"/>
+                <ITEXT CH="portum: harbor; singular masculine accusative from portus, portūs"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="poterant: they were able to; 3rd person plural imperfect from possum, posse, potuī, -"/>
+                <ITEXT CH="poterant: they are able; 3rd person plural imperfect from possum, posse, potuī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="prae: before, in front, because of"/>
+                <ITEXT CH="prae: because of"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="praedictum: the aforesaid; singular neuter accusative past passive participle from praedīcō, praedīcere, praedīxī, praedictus"/>
+                <ITEXT CH="praedictum: aforesaid; singular neuter accusative participle from praedīcō, praedīcere, praedīxī, praedictum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="prīma: first; singular feminine nominative from prīmus, prīma, prīmum"/>
+                <ITEXT CH="prīma: first; singular feminine nominative from prior"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="profundīs: deep, bottomless, boundless; plural ablative from profundus, profunda, profundum"/>
+                <ITEXT CH="profundīs: deep; plural neuter ablative from profundus, profunda, profundum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="propter: because of, near"/>
+                <ITEXT CH="propter: because of"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="psalmōs: psalm; plural masculine accusative from psalmus, psalmī"/>
+                <ITEXT CH="psalmōs: psalms; plural masculine accusative from psalmus, psalmī"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="psalmum: psalm; singular masculine accusative from psalmus, psalmī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="puerī: boy; singular masculine genitive from puer, puerī"/>
+                <ITEXT CH="puerī: boys; plural masculine nominative from puer, puerī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="puerōrum: of boys; plural masculine genitive from puer, puerī"/>
+                <ITEXT CH="puerōrum: of novices, initiates, boys; plural masculine genitive from puer, puerī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="purpūreīs: purple; plural ablative from purpūreus, purpūrea, purpūreum"/>
+                <ITEXT CH="purpūreīs: purple; plural feminine ablative from purpūreus, purpūrea, purpūreum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="quae: who; plural female nom. or neuter nom. or acc. of quis"/>
+                <ITEXT CH="quae: what; plural neuter accusative from quī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="quam: how? how much?"/>
+                <ITEXT CH="quam: how?"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="quandō: when, because"/>
+                <ITEXT CH="quandō: when"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="quarta: fourth; singular feminine nominative from quattuor, quartus -a -um, quaterni -ae -a, -"/>
+                <ITEXT CH="quārta: fourth; singular feminine nominative from quārtus, quārta, quārtum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="quīndecim: fifteen;"/>
+                <ITEXT CH="quīndecim: 15; plural common accusative from quīndecim"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="secunda: second; singular feminine nominative from duo -ae o, secundus -a -um, bīnī -ae -a, bis"/>
+                <ITEXT CH="secunda: second; singular feminine nominative from secundus, secunda, secundum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="sed: but"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="sedendō: sitting; singular masculine ablative future passive participle from sedeō, sedēre, sēdī, sessus"/>
+                <ITEXT CH="sedendō: sitting; singular neuter ablative gerund from sedeō, sedēre, sēdī, sessum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="sexta: sixth"/>
+                <ITEXT CH="sexta: sixth; singular feminine nominative from sextus, sexta, sextum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="similiter: similarly"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="simul: at the same time as"/>
+                <ITEXT CH="simul: together"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="sine: without"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="spissitūdine: density, consistency, thickness; singular feminine ablative from spissitūdō, spissitūdinis"/>
+                <ITEXT CH="spissitūdine: thickness; singular feminine ablative from spissitūdō, spissitūdinis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="stābat: he was standing; 3rd person singular imperfect from stō, stāre, stetī, status"/>
+                <ITEXT CH="stābat: it was standing; 3rd person singular imperfect from stō, stāre, stetī, statum"/>
                 <para PARENT="Vocab"/>
                 <ITEXT CH="statim: immediately"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="suprā: over, above, beyond, before"/>
+                <ITEXT CH="suprā: over, above, beyond"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="Syon: Zion"/>
+                <ITEXT CH="Syon: Zion; singular masculine ablative from Syon"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="tē: to you, accusative from tu"/>
+                <ITEXT CH="tē: you; singular common accusative from tū"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="tenuērunt: they held; 3rd person plural perfect from teneō, tenēre, tenuī, tentus"/>
+                <ITEXT CH="tenuērunt: they held; 3rd person plural perfect from teneō, tenēre, tenuī, tentum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="tertia: third; singular feminine nominative from trēs -es -ia, tertius -a -um, terni -ae -a, ter"/>
+                <ITEXT CH="tertia: third; singular feminine nominative from tertius, tertia, tertium"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="tertium: third; singular neuter nominative from trēs -es -ia, tertius -a -um, terni -ae -a, ter"/>
+                <ITEXT CH="tertium: third; singular masculine accusative from tertius, tertia, tertium"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="trēs: three; plural common nominative from trēs -es -ia, tertius -a -um, terni -ae -a, ter"/>
+                <ITEXT CH="trēs: three; plural masculine accusative from trēs"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="turma: choir, troop, group, crowd; singular feminine nominative from turma, turmae"/>
+                <ITEXT CH="turma: band; singular feminine nominative from turma, turmae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="turmae: choir, troop, group, crowd; singular feminine genitive from turma, turmae"/>
+                <ITEXT CH="turmae: bands; plural feminine nominative from turma, turmae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ūna: one; singular feminine nominative from ūnus -a -um, prīmus -a -um, singulī -ae -a, semel"/>
+                <ITEXT CH="ūna: one; singular feminine nominative from ūnus, ūna, ūnum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="ūsque: until, all the way, up until"/>
+                <ITEXT CH="ūsque: up to, until"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vēnerat: he had come; 3rd person singular pluperfect from veniō, venīre, vēnī, ventus"/>
+                <ITEXT CH="vēnerat: it had come; 3rd person singular pluperfect from veniō, venīre, vēnī, ventum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="versiculum: verse, poetic line; singular masculine accusative from versiculus, versiculī"/>
+                <ITEXT CH="versiculum: verse; singular masculine accusative from versiculus, versiculī"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vesperās: evening; plural feminine accusative from vespera, vesperae"/>
+                <ITEXT CH="vesperās: vespers; plural feminine accusative from vespera, vesperae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vestibus: clothing; plural feminine ablative from vestis, vestis"/>
+                <ITEXT CH="vestibus: garments; plural feminine ablative from vestis, vestis"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vīderant: they had seen; 3rd person plural pluperfect from videō, vidēre, vīdī, vīsus"/>
+                <ITEXT CH="vīderant: they had seen; 3rd person plural pluperfect from videō, vidēre, vīdī, vīsum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vidēre: to see;"/>
+                <ITEXT CH="vidēre: to see; present active infinitive from videō, vidēre, vīdī, vīsum"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vigiliās: vigil, watch; plural feminine accusative from vigilia, vigiliae"/>
+                <ITEXT CH="vigiliās: vigils; plural feminine accusative from vigilia, vigiliae"/>
                 <para PARENT="Vocab"/>
-                <ITEXT CH="vōcēs: voices; 2nd person singular present subjunctive from vocō, vocāre, vocāvī, vocātus"/>
+                <ITEXT CH="vōcēs: voices; plural feminine accusative from vōx, vōcis"/>
                 <trail PARENT="Vocab"/>
             </StoryText>
         </PAGEOBJECT>
-        <PAGEOBJECT XPOS="118.0008" YPOS="81286.1909808918" OwnPage="193" ItemID="2087142085" PTYPE="4" WIDTH="540" HEIGHT="182.496917197379" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 182.497 L0 182.497 L0 0 Z" copath="M0 0 L540 0 L540 182.497 L0 182.497 L0 0 Z" gXpos="118.0008" gYpos="81286.1909808918" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
+        <PAGEOBJECT XPOS="118.0008" YPOS="81286.1909808918" OwnPage="193" ItemID="2087142085" PTYPE="4" WIDTH="540" HEIGHT="193.503286624138" FRTYPE="0" CLIPEDIT="0" PWIDTH="1" PLINEART="1" LOCALSCX="1" LOCALSCY="1" LOCALX="0" LOCALY="0" LOCALROT="0" PICART="1" SCALETYPE="1" RATIO="1" COLUMNS="1" COLGAP="0" AUTOTEXT="0" EXTRA="0" TEXTRA="0" BEXTRA="0" REXTRA="0" VAlign="0" FLOP="1" PLTSHOW="0" BASEOF="0" textPathType="0" textPathFlipped="0" path="M0 0 L540 0 L540 193.503 L0 193.503 L0 0 Z" copath="M0 0 L540 0 L540 193.503 L0 193.503 L0 0 Z" gXpos="118.0008" gYpos="81286.1909808918" gWidth="0" gHeight="0" LAYER="0" NEXTITEM="-1" BACKITEM="-1">
             <StoryText>
                 <DefaultStyle/>
                 <ITEXT FEATURES="inherit superscript" CH="1"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="Lord, have mercy on us."/>
-                <ITEXT CH=" Vulgate Psalm 66:2"/>
+                <ITEXT CH=" Vulgate Psalm 66:2.  "/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="misereātur"/>
+                <ITEXT CH=" takes the genitive instead of accusative, as might be expected."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="2"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="God, come to my aid."/>
@@ -9567,8 +9569,10 @@
                 <ITEXT CH=". Vulgate Psalm 64:2"/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="8"/>
-                <ITEXT FONT="DejaVu Serif Italic" CH="Bless, my sould, the Lord."/>
-                <ITEXT CH=" Vulgate Psalm 102:1. Dominō is in the dative because benedīcere can use the dative instead of the accusative."/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="Bless, my soul, the Lord."/>
+                <ITEXT CH=" Vulgate Psalm 102:1. "/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="Dominō"/>
+                <ITEXT CH=" is in the dative because benedīcere can use the dative instead of the accusative."/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="9"/>
                 <ITEXT FONT="DejaVu Serif Italic" CH="O Lord my God."/>
@@ -9579,7 +9583,9 @@
                 <ITEXT CH=" Vulgate Psalm 112:1"/>
                 <para PARENT="footnotes"/>
                 <ITEXT FEATURES="inherit superscript" CH="11"/>
-                <ITEXT CH="The Quīndecim Gradūs are Vulgate Psalms 119-133."/>
+                <ITEXT CH="The "/>
+                <ITEXT FONT="DejaVu Serif Italic" CH="Quīndecim Gradūs"/>
+                <ITEXT CH=" are Vulgate Psalms 119-133."/>
                 <trail PARENT="footnotes"/>
             </StoryText>
         </PAGEOBJECT>
